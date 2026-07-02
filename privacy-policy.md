@@ -22,7 +22,7 @@ Opened messages may become unrecoverable. SEALD is built around temporary access
 
 ## Support and Legal Contact
 
-For support or legal requests, contact: [support contact placeholder]
+For support or legal requests, contact: acrospira@pec.it
 
 ## Changes
 

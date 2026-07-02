@@ -11,7 +11,7 @@ SEALD is a secure messaging application designed for private, temporary communic
 
 The data controller for SEALD is:
 
-**Luigi Belloni**  
+**Acrospira - Luigi Belloni**  
 Italy  
 VAT ID: IT04788420406 
 Official contact (Privacy, Legal and Support): **acrospira@pec.it**
@@ -150,7 +150,7 @@ The latest version will always be published through the official SEALD Privacy P
 
 For all privacy, legal, security or support requests:
 
-**Luigi Belloni**  
+**Acrospira - Luigi Belloni**  
 VAT ID: IT04788420406
 Italy
 

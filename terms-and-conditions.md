@@ -22,4 +22,4 @@ To the maximum extent allowed by law, SEALD is not liable for loss of data, mess
 
 ## Contact
 
-For support or legal requests, contact: [support contact placeholder]
+For support or legal requests, contact: acrospira@pec.it

@@ -1,14 +1,31 @@
 # SEALD Terms of Use
 
-Last updated: August 2026
+- **Effective Date:** August 2026
+- **Last Updated:** August 2026
 
-By using SEALD, you agree to these Terms of Use and acknowledge the SEALD Privacy Policy.
+These Terms of Use govern the use of **SEALD**. By downloading or using SEALD, you agree to these Terms and acknowledge the SEALD Privacy Policy.
 
-## Service
+## Service Provider
+
+SEALD is operated by:
+
+- **Acrospira - Luigi Belloni**
+- Italy
+- VAT ID: **IT04788420406**
+
+Official contact for Legal, Privacy and Support requests:
+
+**acrospira@pec.it**
+
+## Description of the Service
 
 SEALD provides a sealed inbox for encrypted, one-shot messages. It is intentionally not a continuous chat service. It does not provide phone contact import, email or phone-number identity, cloud sync, backup, multi-device sync, groups, or attachments.
 
 Push notifications, when enabled, are generic and do not include message previews.
+
+## Eligibility
+
+You must comply with all applicable laws when using SEALD. If required by the laws of your country, you must meet the minimum legal age to use the application.
 
 ## Free and Pro
 
@@ -40,19 +57,25 @@ Prohibited uses include:
 - Distribution of illegal content or coordination of illegal activity.
 - Attempts to interfere with SEALD, its backend, users, or stores.
 
+You remain solely responsible for the content you send or receive.
+
 ## Blocking and Reporting
 
 SEALD may provide tools to block SEALD IDs and report abuse. If a receiver blocks a SEALD ID, new messages from that blocked ID may be rejected without clearly revealing the block to the sender.
 
 Reports upload metadata only by default: reporter SEALD ID, reported SEALD ID, optional message ID, reason, and timestamp. Message plaintext is not automatically uploaded.
 
-SEALD may review reports and take action including blocking, limiting, deleting data, or terminating access where appropriate.
+SEALD may review reports and take action including blocking, limiting, deleting data, suspending, or terminating access where appropriate.
 
-## Ephemeral Messages
+## Temporary and One-Time Messages
 
-SEALD messages are designed for temporary access. Messages may disappear after opening, deletion, or expiration. SEALD does not guarantee delivery, recovery, backup, or long-term availability.
+SEALD messages are designed for temporary access. Messages may disappear after opening, deletion, or expiration. SEALD does not guarantee delivery, recovery, backup, permanent storage, or long-term availability.
 
 The one-time/open-once behavior depends on backend state, device state, network connectivity, and successful app operation. If a device, SEALD ID, private key, or local data is lost, messages addressed to that identity may be impossible to recover.
+
+## End-to-End Encryption
+
+Messages are encrypted before transmission. Private encryption keys remain on the user's device. SEALD cannot read the plaintext content of encrypted messages.
 
 ## Delete SEALD Identity
 
@@ -66,14 +89,55 @@ SEALD Pro purchases are handled by Google Play Billing. Payment processing, refu
 
 If Billing is unavailable, canceled, pending, or fails, SEALD Pro should not unlock until a valid lifetime purchase or restore is available.
 
+## Availability and Service Changes
+
+Features may be added, modified, or removed when necessary to improve security, reliability, or usability. Temporary interruptions may occur during maintenance, backend outages, app store review delays, device limitations, network issues, or technical incidents.
+
+## Intellectual Property
+
+SEALD, its name, branding, logos, software, and related materials are protected by applicable intellectual property laws. No license is granted except the right to use the application in accordance with these Terms.
+
+## Disclaimer
+
+SEALD is provided on an "AS IS" and "AS AVAILABLE" basis. To the maximum extent permitted by applicable law, no warranties are made regarding uninterrupted availability, fitness for a particular purpose, delivery, recoverability, or error-free operation.
+
+## Limitation of Liability
+
+To the fullest extent permitted by law, Acrospira and Luigi Belloni shall not be liable for:
+
+- loss of messages;
+- message expiration;
+- data loss;
+- indirect or consequential damages;
+- service interruptions;
+- misuse of the application by users.
+
+Nothing in these Terms excludes liability where such exclusion is prohibited by applicable law.
+
 ## Security Limits
 
 SEALD is designed to minimize server knowledge and reduce persistence. No app can guarantee absolute security against compromised devices, malware, operating system vulnerabilities, physical access attacks, external cameras, or recipients who intentionally copy information after viewing it.
 
-## Changes and Availability
+## Termination
 
-SEALD features may evolve, change, or be discontinued over time. SEALD may be unavailable due to maintenance, backend outages, app store review delays, device limitations, or network issues.
+We reserve the right to suspend or terminate access to SEALD where necessary to protect the security of the service, enforce these Terms, address abuse, or comply with legal obligations.
+
+## Governing Law
+
+These Terms shall be governed by the laws of Italy, without prejudice to any mandatory consumer protection laws applicable in the user's country of residence.
+
+## Changes
+
+These Terms may be updated from time to time. The latest version will always be published through the official SEALD Terms of Use page.
 
 ## Contact
 
-Use the support contact listed on the Google Play store listing until a dedicated SEALD support address is configured here.
+For legal, privacy, security, or support requests:
+
+- **Acrospira - Luigi Belloni**
+- Italy
+- VAT ID: **IT04788420406**
+
+Official contact:
+
+**acrospira@pec.it**

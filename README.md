@@ -1,10 +1,21 @@
-﻿# SEALD Legal
+# SEALD Legal
 
-SEALD legal and public policy documents.
+Public legal and safety documents for SEALD.
 
 ## Documents
 
 - [Privacy Policy](privacy-policy.md)
-- [Terms and Conditions](terms-and-conditions.md)
+- [Terms of Use](terms-and-conditions.md)
+- [Delete SEALD identity and data](delete-seald-identity.md)
+- [Safety and abuse reporting](safety.md)
 
-These documents are public-facing references for SEALD users, stores, and support workflows.
+## GitHub Pages
+
+Enable GitHub Pages for this repository from the default branch. Expected public URLs:
+
+- `https://acrospira.github.io/seald-legal/privacy-policy.html`
+- `https://acrospira.github.io/seald-legal/terms-and-conditions.html`
+- `https://acrospira.github.io/seald-legal/delete-seald-identity.html`
+- `https://acrospira.github.io/seald-legal/safety.html`
+
+Do not publish secrets, support inbox credentials, billing credentials, Firebase service accounts, or private legal correspondence in this repository.

@@ -13,9 +13,7 @@ SEALD is operated by:
 - Italy
 - VAT ID: **IT04788420406**
 
-Official contact for Legal, Privacy and Support requests:
-
-**acrospira@pec.it**
+For privacy, legal, safety, deletion, or support requests, contact: acrospira@pec.it
 
 ## Description of the Service
 
@@ -25,7 +23,9 @@ Push notifications, when enabled, are generic and do not include message preview
 
 ## Eligibility
 
-You must comply with all applicable laws when using SEALD. If required by the laws of your country, you must meet the minimum legal age to use the application.
+SEALD is intended only for users who are at least 18 years old. By using SEALD, you confirm that you are 18 or older.
+
+You must comply with all applicable laws when using SEALD.
 
 ## Free and Pro
 
@@ -132,12 +132,8 @@ These Terms may be updated from time to time. The latest version will always be 
 
 ## Contact
 
-For legal, privacy, security, or support requests:
+For privacy, legal, safety, deletion, or support requests, contact: acrospira@pec.it
 
 - **Acrospira - Luigi Belloni**
 - Italy
 - VAT ID: **IT04788420406**
-
-Official contact:
-
-**acrospira@pec.it**

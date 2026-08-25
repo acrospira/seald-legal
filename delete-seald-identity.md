@@ -38,4 +38,4 @@ Some data may remain briefly in backups, infrastructure logs, or provider system
 
 ## Need Help?
 
-Use the support contact listed on the Google Play store listing until a dedicated SEALD support address is configured here.
+For privacy, legal, safety, deletion, or support requests, contact: acrospira@pec.it

@@ -4,6 +4,8 @@ Last updated: August 2026
 
 SEALD is intended for private, temporary, end-to-end encrypted messages. It must not be used for illegal, abusive, exploitative, or harmful activity.
 
+SEALD is intended only for users who are at least 18 years old.
+
 ## Prohibited Content and Conduct
 
 Do not use SEALD for:
@@ -49,4 +51,4 @@ SEALD may review abuse reports and take action where appropriate, including bloc
 
 SEALD is not an emergency service. If someone is in immediate danger, contact local emergency services.
 
-For support or legal requests, use the support contact listed on the Google Play store listing until a dedicated SEALD support address is configured here.
+For privacy, legal, safety, deletion, or support requests, contact: acrospira@pec.it

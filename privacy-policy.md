@@ -13,9 +13,7 @@ The data controller for SEALD is:
 - Italy
 - VAT ID: **IT04788420406**
 
-Official contact for Privacy, Legal and Support requests:
-
-**acrospira@pec.it**
+For privacy, legal, safety, deletion, or support requests, contact: acrospira@pec.it
 
 ## What SEALD Is
 
@@ -123,7 +121,7 @@ Where applicable by law, users may request:
 - deletion of personal data where applicable;
 - restriction or objection to processing where legally permitted.
 
-Requests should be sent to **acrospira@pec.it**.
+For privacy, legal, safety, deletion, or support requests, contact: acrospira@pec.it
 
 ## Service Providers
 
@@ -138,7 +136,7 @@ These providers process data only as needed for hosting, delivery, notification,
 
 ## Children's Privacy
 
-SEALD is not intended for children under the minimum age required by applicable law. SEALD does not knowingly collect personal information from children.
+SEALD is not intended for users under 18. SEALD does not knowingly collect data from minors. If we become aware that a minor has used SEALD, we may delete the related identity and data where appropriate.
 
 ## International Users
 
@@ -150,15 +148,11 @@ SEALD is designed to minimize server knowledge and reduce message persistence. N
 
 ## Contact
 
-For all privacy, legal, security or support requests:
+For privacy, legal, safety, deletion, or support requests, contact: acrospira@pec.it
 
 - **Acrospira - Luigi Belloni**
 - Italy
 - VAT ID: **IT04788420406**
-
-Official contact:
-
-**acrospira@pec.it**
 
 ## Changes
 

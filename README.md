@@ -50,8 +50,6 @@ Enable GitHub Pages for this repository from the default branch. Expected public
 - Italy
 - VAT ID: **IT04788420406**
 
-Official Privacy, Legal and Support contact:
-
-**acrospira@pec.it**
+For privacy, legal, safety, deletion, or support requests, contact: acrospira@pec.it
 
 Do not publish secrets, support inbox credentials, billing credentials, Firebase service accounts, or private legal correspondence in this repository.

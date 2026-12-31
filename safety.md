@@ -1,8 +1,8 @@
 # SEALD Safety and Abuse Reporting
 
-Last updated: August 2026
+Last updated: 31 December 2026
 
-SEALD is intended for private, temporary, end-to-end encrypted messages. It must not be used for illegal, abusive, exploitative, or harmful activity.
+SEALD is intended for private, temporary, end-to-end encrypted messages and for optional AI Rooms. It must not be used for illegal, abusive, exploitative, or harmful activity.
 
 SEALD is intended only for users who are at least 18 years old.
 
@@ -33,6 +33,8 @@ Users can report abuse from inside the app. Reports upload metadata only by defa
 - Timestamp.
 
 Message plaintext is not uploaded automatically.
+
+Every AI answer in an AI Room also has a Report option. It sends the provider name in place of a SEALD ID, together with the reason and the time. The conversation is not included.
 
 Report reasons include:
 

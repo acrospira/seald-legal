@@ -1,7 +1,7 @@
 # SEALD Terms of Use
 
-- **Effective Date:** August 2026
-- **Last Updated:** August 2026
+- **Effective Date:** 31 December 2026
+- **Last Updated:** 31 December 2026
 
 These Terms of Use govern the use of **SEALD**. By downloading or using SEALD, you agree to these Terms and acknowledge the SEALD Privacy Policy.
 
@@ -17,7 +17,7 @@ For privacy, legal, safety, deletion, or support requests, contact: acrospira@pe
 
 ## Description of the Service
 
-SEALD provides a sealed inbox for encrypted, one-shot messages. It is intentionally not a continuous chat service. It does not provide phone contact import, email or phone-number identity, cloud sync, backup, multi-device sync, groups, or attachments.
+SEALD provides a sealed inbox for encrypted, one-shot messages between people, and optional AI Rooms where AI services chosen by the user discuss a question. It is intentionally not a continuous chat service between people. It does not provide phone contact import, email or phone-number identity, cloud sync, backup, multi-device sync, groups, or attachments.
 
 Push notifications, when enabled, are generic and do not include message previews.
 
@@ -29,19 +29,32 @@ You must comply with all applicable laws when using SEALD.
 
 ## Free and Pro
 
-Receiving and opening sealed messages is free.
-
 Free includes:
 
-- 5 sent sealed messages per month.
-- Default 10 second viewing duration.
-- Up to 5 saved local identities.
-- Manual recipient ID entry.
-- Inbox, receiving, opening, biometric unlock, and screenshot protection.
+- Sending, receiving, and opening sealed messages, subject to technical limits that prevent abuse.
+- Message expiry of 1, 6, or 24 hours, and reading time of 1, 5, or 30 minutes.
+- Saved local identities.
+- Inbox, biometric unlock, and screenshot protection where the device supports it.
+- One trial AI Room with 2 AIs, up to 2 rounds, and a 30 minute duration.
+- Masking of personal details in AI Rooms.
 
-SEALD Pro is a one-time lifetime purchase through Google Play Billing with product ID `pro_lifetime`. It is not a subscription. Pro includes unlimited sending, custom 10/30/60 second durations, and unlimited saved local identities.
+SEALD Pro is a one-time lifetime purchase through Google Play Billing with product ID `pro_lifetime`. It is not a subscription. Pro adds AI Rooms without a room limit, up to 3 AIs per room, up to 5 rounds, all preset and custom roles, and durations of 15, 30, or 60 minutes.
+
+SEALD Pro does not include AI usage. AI providers bill it separately to the user's own account.
 
 Prices are provided by Google Play and may vary by region, taxes, and store configuration.
+
+## AI Rooms
+
+To use AI Rooms, the user connects an API key from OpenAI, Anthropic, or Google. The user is responsible for that account, for keeping the key safe, for following the provider's terms, and for all charges made by the provider. A ChatGPT, Claude, or Gemini subscription does not normally include API usage. SEALD recommends setting a spending limit with the provider.
+
+AI answers are generated automatically. They can be wrong, incomplete, or offensive, and they are not medical, legal, financial, or other professional advice. Users should check important information before relying on it.
+
+The app masks some personal details before sending text, but masking can miss information. Users must not send other people's personal or confidential information unless they have the right to do so.
+
+Rooms exist only in the memory of the phone and cannot be recovered after they end. AI providers may change, limit, or stop their services, and SEALD does not control them. SEALD is not affiliated with or endorsed by OpenAI, Anthropic, or Google.
+
+Users can report an AI answer from inside the app.
 
 ## Acceptable Use
 
@@ -56,6 +69,7 @@ Prohibited uses include:
 - Malware, credential theft, unauthorized access, or evasion of law enforcement.
 - Distribution of illegal content or coordination of illegal activity.
 - Attempts to interfere with SEALD, its backend, users, or stores.
+- Using AI Rooms to produce content prohibited by these Terms or by the AI provider.
 
 You remain solely responsible for the content you send or receive.
 
@@ -75,7 +89,7 @@ The one-time/open-once behavior depends on backend state, device state, network 
 
 ## End-to-End Encryption
 
-Messages are encrypted before transmission. Private encryption keys remain on the user's device. SEALD cannot read the plaintext content of encrypted messages.
+Sealed messages between people are encrypted before transmission. AI Rooms are not end-to-end encrypted: the chosen AI providers read the text in order to answer. Private encryption keys remain on the user's device. SEALD cannot read the plaintext content of encrypted messages.
 
 ## Delete SEALD Identity
 

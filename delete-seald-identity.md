@@ -1,6 +1,6 @@
 # Delete SEALD Identity and Data
 
-Last updated: August 2026
+Last updated: 31 December 2026
 
 Users can delete their SEALD identity and related data from inside the app.
 
@@ -26,11 +26,13 @@ The deletion flow is designed to remove or schedule deletion of:
 - Messages associated with the identity where technically and legally appropriate.
 - Block relations involving the identity.
 - Report metadata involving the identity where appropriate.
-- Local private key, local auth token, saved local identities, local send counters, and local Terms acceptance state.
+- Local private key, local auth token, saved local identities, AI provider API keys, any open AI Room, and local Terms and AI Room consent.
 
 ## What Deletion Does Not Do
 
 Deleting a SEALD identity does not delete the user's Google Play purchase record. A SEALD Pro lifetime purchase may remain restorable through Google Play after reinstalling or creating a new SEALD identity.
+
+Deletion does not remove text already sent to an AI provider in an AI Room, or the API key itself from the provider account. Users can manage both on the provider's website. A count of trial AI Rooms used remains on the device.
 
 ## Retention Notes
 
